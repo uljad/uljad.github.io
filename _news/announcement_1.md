@@ -1,8 +1,11 @@
 ---
 layout: post
-date: 2015-10-22 15:59:00-0400
-inline: true
+title: Paper Accepted at NeurIPS
+date: 2025-09-18 23:00
+inline: false
 related_posts: false
 ---
 
-A simple inline announcement.
+A Clean Slate for Offline RL Accepted at NeurIPS as an Oral!  :sparkles: :smile:
+
+---

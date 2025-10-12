@@ -1,14 +1,11 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - uljad
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - EmptyJackson/unifloral
+  - FLAIROx/IFG
+  - uljad/DaJax
+  - uljad/SCA11_AES
+
