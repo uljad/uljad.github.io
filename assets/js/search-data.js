@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "Publications",
-          description: "List of Publications I have worked on",
+          description: "List of papers I have worked on",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "Projects",
-          description: "A growing collection of your cool projects.",
+          description: "These are some projects I have worked on, also part of my Undergraduate portfolio.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -93,13 +93,23 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
+            },},{id: "news-llm-paper-accepted-at-icml-39-s-exait-workshop",
+          title: 'LLM Paper accepted at ICML&amp;#39;s EXAIT Workshop',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/annoucement_exait/";
             },},{id: "news-started-internship-at-j-p-morgan-ai-research",
           title: 'Started Internship at J.P.Morgan AI Research',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/annoucement_jpm/";
-            },},{id: "news-paper-accepted-at-neurips",
-          title: 'Paper Accepted at NeurIPS',
+            },},{id: "news-bioimpedance-paper-accepted-at-ieee-journal",
+          title: 'Bioimpedance paper accepted at IEEE Journal',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/annoucement_tim/";
+            },},{id: "news-paper-accepted-at-neurips-as-an-oral",
+          title: 'Paper Accepted at NeurIPS as an Oral',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_1/";
