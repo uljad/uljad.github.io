@@ -34,10 +34,96 @@ layout: default
         {% if page.profile.more_info %}
           <div class="more-info">{{ page.profile.more_info }}</div>
         {% endif %}
+        
+        <!-- Social icons under profile picture -->
+        {% if page.social %}
+          <div class="social-profile">
+            <div class="contact-icons">{% include social.liquid %}</div>
+          </div>
+        {% endif %}
       </div>
     {% endif %}
 
     <div class="clearfix">{{ content }}</div>
+
+    <!-- Education and Interests Row -->
+    <div class="row justify-content-center">
+      <!-- Education Column -->
+      <div class="col-md-5">
+        <h2>
+          <a href="{{ '/cv/' | relative_url }}" style="color: inherit">Education</a>
+        </h2>
+        <div class="education-interests-section">
+          <div class="education-item">
+            <div class="education-icon">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="education-content">
+              <div class="education-title">PhD in AI and Machine Learning, 2022-2026</div>
+              <div class="education-institution">University of Oxford</div>
+            </div>
+          </div>
+          <div class="education-item">
+            <div class="education-icon">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="education-content">
+              <div class="education-title">BSc in Electrical Engineering, 2018-2022</div>
+              <div class="education-institution">New York University</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Research Interests Column -->
+      <div class="col-md-5">
+        <h2>
+          <a href="{{ '/cv/' | relative_url }}" style="color: inherit">Research Interests</a>
+        </h2>
+        <div class="education-interests-section">
+          <div class="interests-item">
+            <div class="interests-icon">
+              <i class="fa-solid fa-book"></i>
+            </div>
+            <div class="interests-content">
+              <div class="interests-title">Reinforcement Learning (Off and Online)</div>
+            </div>
+          </div>
+          <div class="interests-item">
+            <div class="interests-icon">
+              <i class="fa-solid fa-book"></i>
+            </div>
+            <div class="interests-content">
+              <div class="interests-title">World Models</div>
+            </div>
+          </div>
+          <div class="interests-item">
+            <div class="interests-icon">
+              <i class="fa-solid fa-book"></i>
+            </div>
+            <div class="interests-content">
+              <div class="interests-title">LLMs for Reasoning and Exploring </div>
+            </div>
+          </div>
+          <div class="interests-item">
+            <div class="interests-icon">
+              <i class="fa-solid fa-book"></i>
+            </div>
+            <div class="interests-content">
+              <div class="interests-title">Control Theory</div>
+            </div>
+          </div>
+          <div class="interests-item">
+            <div class="interests-icon">
+              <i class="fa-solid fa-book"></i>
+            </div>
+            <div class="interests-content">
+              <div class="interests-title">Robotics Perception and Planning</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
@@ -47,13 +133,6 @@ layout: default
       {% include news.liquid limit=true %}
     {% endif %}
 
-    <!-- Latest posts -->
-    {% if page.latest_posts and page.latest_posts.enabled %}
-      <h2>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">Latest Posts</a>
-      </h2>
-      {% include latest_posts.liquid %}
-    {% endif %}
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
@@ -63,11 +142,9 @@ layout: default
       {% include selected_papers.liquid %}
     {% endif %}
 
-    <!-- Social -->
+    <!-- Contact Note -->
     {% if page.social %}
-      <div class="social">
-        <div class="contact-icons">{% include social.liquid %}</div>
-
+      <div class="contact-note-bottom">
         <div class="contact-note">{{ site.contact_note }}</div>
       </div>
     {% endif %}

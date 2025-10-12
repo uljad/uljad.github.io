@@ -6,7 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Uljad
 last_name: Berdica
 contact_note: >
-  Reach out via Email or LinkedIn.
+  If you wish, please reach out via Email or LinkedIn.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Personal website of Uljad Berdica
 footer_text: >
@@ -432,7 +432,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+      fonts: "https://fonts.googleapis.com/css?family=Titillium+Web:300,400,600,700|Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
   highlightjs:
     integrity:
       css:

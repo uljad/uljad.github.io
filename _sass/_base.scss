@@ -3,6 +3,9 @@
  ******************************************************************************/
 
 // Typography
+body {
+  font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
+}
 
 p,
 h1,
@@ -213,6 +216,145 @@ ul.task-list input[type="checkbox"] {
 
 .profile.float-left {
   margin-right: 1rem;
+}
+
+.social-profile {
+  margin-top: 1rem;
+  text-align: center;
+  
+  .contact-icons {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    
+    a {
+      margin: 0 0.5rem;
+      
+      img {
+        width: 3rem;
+        height: 3rem;
+        margin-bottom: 0.5rem;
+      }
+
+      svg {
+        width: 3rem;
+        height: 3rem;
+        margin-bottom: 0.5rem;
+
+        image {
+          width: 3rem;
+          height: 3rem;
+        }
+      }
+
+      i::before {
+        color: var(--global-text-color);
+        transition-property: all 0.2s ease-in-out;
+      }
+
+      &:hover {
+        text-decoration: none;
+
+        i::before {
+          color: var(--global-theme-color);
+        }
+      }
+    }
+  }
+  
+}
+
+.profile-interests {
+  margin-top: 2rem;
+  
+  h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: var(--global-text-color);
+  }
+  
+  .education-interests-section {
+    .interests-item {
+      margin-bottom: 0.8rem;
+      
+      .interests-icon {
+        margin-right: 0.8rem;
+        margin-top: 0.1rem;
+        
+        i {
+          color: var(--global-theme-color);
+          font-size: 1rem;
+        }
+      }
+      
+      .interests-content {
+        .interests-title {
+          color: var(--global-text-color);
+          font-weight: 400;
+          font-size: 0.9rem;
+          line-height: 1.3;
+        }
+      }
+    }
+  }
+}
+
+// Education and Interests styling
+.education-interests-section {
+  margin-top: 1rem;
+  
+  .education-item,
+  .interests-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+    
+    .education-icon,
+    .interests-icon {
+      margin-right: 1rem;
+      margin-top: 0.2rem;
+      
+      i {
+        color: var(--global-theme-color);
+        font-size: 1.2rem;
+      }
+    }
+    
+    .education-content,
+    .interests-content {
+      flex: 1;
+      
+      .education-title,
+      .interests-title {
+        color: var(--global-text-color);
+        font-weight: 500;
+        margin-bottom: 0.2rem;
+        font-size: 1rem;
+      }
+      
+      .education-institution {
+        color: var(--global-text-color-light);
+        font-size: 0.9rem;
+        font-style: italic;
+      }
+    }
+  }
+}
+
+// Center the education and interests sections
+.row.justify-content-center .col-md-5 {
+  margin: 0 1rem;
+}
+
+// Contact note at bottom
+.contact-note-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  
+  .contact-note {
+    font-size: 0.8rem;
+    color: var(--global-text-color-light);
+  }
 }
 
 @media (min-width: 576px) {
@@ -675,6 +817,18 @@ footer.sticky-bottom {
   .card {
     img {
       width: 100%;
+    }
+    
+    .card-body {
+      .card-title {
+        font-size: 1.1rem;
+        margin-bottom: 0.75rem;
+      }
+      
+      .card-text {
+        font-size: 0.85rem;
+        line-height: 1.4;
+      }
     }
   }
 

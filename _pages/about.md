@@ -23,15 +23,15 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-I am a PhD student at the University of Oxford and a 2022 Rhodes Scholar (the first Albanian national in history). I am reading for my Engineering Science PhD with the Centre for Doctoral Training Program in Autonomous Intelligent Machines and Systems and plan to finish my thesis by Spring of 2026. My research interests include Robot Perception and Planning, Control Theory as well as Interpretable Machine Learning, Reinforcement Learning and mathematical approaches to AI Safety paradigms. In May 2022, I obtained an Electrical Engineering degree at NYU with University Honors and Great Distinction. My past endeavours include significant research work in Electronics, Robotics, Hardware Cybersecurity Attacks and Applied Mathematics. Through my diverse course load, I have always aimed to be as multifaceted and technically well-rounded as possible. I want to meaningfully apply my knowledge across domains and bravely, yet ethically, push to new challenging directions. The following is a compilation of some of my projects that I have found the most fun and interesting
 
-<!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a Rhodes Scholar and PhD researcher at the [University of Oxford](https://aims.robots.ox.ac.uk/) focusing on Reinforcement Learning, Predictive Models and Game Theory applications. Working on meaningful AI that works by learning from experience and Bitter Lesson(s). I am supervised by Prof. Jakob Foerster and Prof. Perla Maiolino from the Oxford Robotics Institute. 
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My most recent work published work includes methods in making Large Language Models more effective in test-time reasoning, algorithmic unification of Offline Reinforcement Learning Algorithms that we then used to discover new ones and bioimpedance measurement methodologies that make wearable devices more effective in monitoring the health and safety of construction workers.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
+I love good science, simple elegant work, clear papers and cool visualizations. I also work with LLMs and Robots. I have casual opinions on art and comedy which probably are interpolations of others'.
+
+<!-- I am a PhD student at the University of Oxford and a 2022 Rhodes Scholar (the first Albanian national in history).  [subreddit](http://reddit.com) I am `reading` for my Engineering Science PhD with the Centre for Doctoral Training Program in Autonomous Intelligent Machines and Systems and plan to finish my thesis by Spring of 2026. My research interests include Robot Perception and Planning, Control Theory as well as Interpretable Machine Learning, Reinforcement Learning and mathematical approaches to AI Safety paradigms. In May 2022, I obtained an Electrical Engineering degree at NYU with University Honors and Great Distinction. My past endeavours include significant research work in Electronics, Robotics, Hardware Cybersecurity Attacks and Applied Mathematics. Through my diverse course load, I have always aimed to be as multifaceted and technically well-rounded as possible. I want to meaningfully apply my knowledge across domains and bravely, yet ethically, push to new challenging directions. The following is a compilation of some of my projects that I have found the most fun and interesting -->
+
