@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://uljad.github.io/sitemap.xml
+Sitemap: https://uljad.com/sitemap.xml
