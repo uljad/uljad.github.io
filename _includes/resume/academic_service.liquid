@@ -1,0 +1,61 @@
+<div class="academic-service">
+  <p class="academic-service-description">Venues I have served as a reviewer or Program Committee member for:</p>
+  {% for content in data[1] %}
+    <div class="row">
+      <div class="col-md-4">
+        <h5 class="academic-service-title">Journals</h5>
+        <ul class="list-unstyled">
+          {% for journal in content.journals %}
+            <li class="academic-service-item academic-service-small">{{ journal }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5 class="academic-service-title">Conferences</h5>
+        <ul class="list-unstyled">
+          {% for conference in content.conferences %}
+            <li class="academic-service-item academic-service-small">{{ conference }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5 class="academic-service-title">Workshops</h5>
+        <ul class="list-unstyled">
+          {% for workshop in content.workshops %}
+            <li class="academic-service-item academic-service-small">{{ workshop }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  {% endfor %}
+</div>
+
+<style>
+.academic-service-description {
+  margin-bottom: 1.5rem;
+  color: var(--global-text-color);
+}
+
+.academic-service-title {
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: var(--global-theme-color);
+}
+
+.academic-service-item {
+  margin-bottom: 0.5rem;
+  padding-left: 0.5rem;
+}
+
+.academic-service-item:before {
+  content: "•";
+  color: var(--global-theme-color);
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+
+.academic-service-small {
+  font-size: 0.85rem;
+  padding-left: 0.2rem;
+}
+</style>

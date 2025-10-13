@@ -1,0 +1,50 @@
+<div class="academic-service">
+  {% for content in entry.contents %}
+    <div class="row">
+      <div class="col-md-4">
+        <h5 class="academic-service-title">Journals</h5>
+        <ul class="list-unstyled">
+          {% for journal in content.journals %}
+            <li class="academic-service-item">{{ journal }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5 class="academic-service-title">Conferences</h5>
+        <ul class="list-unstyled">
+          {% for conference in content.conferences %}
+            <li class="academic-service-item">{{ conference }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5 class="academic-service-title">Workshops</h5>
+        <ul class="list-unstyled">
+          {% for workshop in content.workshops %}
+            <li class="academic-service-item">{{ workshop }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  {% endfor %}
+</div>
+
+<style>
+.academic-service-title {
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: var(--global-theme-color);
+}
+
+.academic-service-item {
+  margin-bottom: 0.5rem;
+  padding-left: 0.5rem;
+}
+
+.academic-service-item:before {
+  content: "•";
+  color: var(--global-theme-color);
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+</style>

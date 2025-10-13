@@ -25,6 +25,25 @@
       "courses": ["Studied in Paris, Shanghai, New York and Abu Dhabi as part of my degree."]
     }
   ],
+  "academic_service": [
+    {
+      "journals": [
+        "IEEE Robotics and Automation Letters"
+      ],
+      "conferences": [
+        "AAAI 2026",
+        "ICLR 2026",
+        "ICML 2025",
+        "IEEE RoboSoft 2024"
+      ],
+      "workshops": [
+        "MTI-LLM @ NeurIPS 2025",
+        "EXAIT @ ICML 2025",
+        "FoRLaC @ ICML 2024",
+        "Agentic Markets @ ICML 2024 "
+      ]
+    }
+  ],
   "work": [
     {
       "name": "JPMorganChase",
