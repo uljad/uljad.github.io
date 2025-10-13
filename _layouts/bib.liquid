@@ -253,6 +253,13 @@
       {% if entry.website %}
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
       {% endif %}
+      {% if entry.promo %}
+        {% if entry.promo contains '://' %}
+          <a href="{{ entry.promo }}" class="btn btn-sm z-depth-0" role="button">Promo</a>
+        {% else %}
+          <a href="{{ entry.promo | prepend: '/assets/html/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Promo</a>
+        {% endif %}
+      {% endif %}
     </div>
     {% if site.enable_publication_badges %}
       {% assign entry_has_altmetric_badge = false %}

@@ -24,4 +24,4 @@ Perhaps most refreshingly, behind their artistic seriousness lies a genuine warm
 
 ---
 
-*This blog post explores how to use music to remember wha truly matters.*
+*This blog post explores how to use music to remember what truly matters.*
