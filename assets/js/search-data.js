@@ -88,12 +88,7 @@ ninja.data = [{
             window.location.href = "/blog/2024/bad-comedy/";
           
         },
-      },{id: "books-the-godfather",
-          title: 'The Godfather',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/the_godfather/";
-            },},{id: "news-llm-paper-accepted-at-icml-39-s-exait-workshop",
+      },{id: "news-llm-paper-accepted-at-icml-39-s-exait-workshop",
           title: 'LLM Paper accepted at ICML&amp;#39;s EXAIT Workshop',
           description: "",
           section: "News",handler: () => {
