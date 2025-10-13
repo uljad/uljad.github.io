@@ -98,8 +98,8 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/annoucement_jpm/";
-            },},{id: "news-bioimpedance-paper-accepted-at-ieee-journal",
-          title: 'Bioimpedance paper accepted at IEEE Journal',
+            },},{id: "news-electronics-paper-accepted-at-ieee-journal",
+          title: 'Electronics paper accepted at IEEE Journal',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/annoucement_tim/";
