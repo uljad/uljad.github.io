@@ -67,7 +67,7 @@ horizontal: false
 <div class="portfolio-link-section" style="text-align: center; margin-top: 3rem; padding: 2rem; background-color: var(--global-card-bg-color); border-radius: 8px; border: 1px solid var(--global-divider-color);">
   <h3 style="color: var(--global-text-color); margin-bottom: 1rem;">Previous Portfolio</h3>
   <p style="color: var(--global-text-color-light); margin-bottom: 1.5rem;">Check out my undergraduate portfolio with additional projects and detailed work.</p>
-  <a href="https://uljad.github.io/old-portfolio/" target="_blank" rel="noopener noreferrer" 
+  <a href="https://uljad.com/first_react_portfolio/" target="_blank" rel="noopener noreferrer" 
      style="display: inline-block; padding: 0.75rem 1.5rem; background-color: var(--global-theme-color); color: white; text-decoration: none; border-radius: 6px; font-weight: 500; transition: all 0.2s ease;">
     View Old Portfolio
   </a>
