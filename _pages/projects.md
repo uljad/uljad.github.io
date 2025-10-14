@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: These are some projects I have worked on, also part of my Undergraduate portfolio.
+description: These are some projects I have worked on.
 nav: true
 nav_order: 4
 display_categories: [Engineering]
@@ -10,6 +10,9 @@ horizontal: false
 ---
 
 <!-- pages/projects.md -->
+
+<!-- Check my [undergraduate portfolio](https://uljad.com/first_react_portfolio/) for older ones. -->
+
 <div class="projects">
 {% if site.enable_project_categories and page.display_categories %}
   <!-- Display categorized projects -->
