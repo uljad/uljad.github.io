@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Shkodra Elektronike - A way to remember"
-date: 2025-09-01
+date: 2025-03-01
 author: Uljad Berdica
 tags: [electronics, technology, innovation]
 categories: [Music, Technology]
