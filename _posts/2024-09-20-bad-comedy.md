@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Rise of the Performative Audience"
-date: 2024-09-01
+date: 2024-09-15
 author: Uljad Berdica
 tags: [art-criticism]
 categories: [Disappointment]
