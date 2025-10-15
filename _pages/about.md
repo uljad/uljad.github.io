@@ -3,7 +3,7 @@ layout: about
 title: About
 permalink: /
 # subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
-subtitle: <strong>AI Researcher</strong>
+subtitle: <strong>AI Researcher</strong>, Former Stand-Up Comedian
 
 profile:
   align: right
