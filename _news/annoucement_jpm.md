@@ -6,6 +6,6 @@ inline: false
 related_posts: false
 ---
 
-Started my Internship as an AI Resarch Associate at J.P. Morgan :smile. 
+Started work at the **Associate** level at [J.P. Morgan's AI Research group](https://www.jpmorgan.com/technology/artificial-intelligence/about). 
 
-I am working with the Reinforcement Learning and Optimization Team. 
+I am working with the **Reinforcement Learning and Optimization** Team. 
