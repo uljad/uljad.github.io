@@ -3,7 +3,7 @@ layout: about
 title: About
 permalink: /
 # subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
-subtitle: <strong>AI Researcher</strong>, Former Stand-Up Comedian
+subtitle: <strong>AI Researcher</strong> and LLM Prompter
 
 profile:
   align: right
@@ -29,9 +29,9 @@ latest_posts:
 
 I am a 2022 Rhodes Scholar and <strong>final year PhD student</strong> in the [CDT-AIMS](https://aims.robots.ox.ac.uk/) program at the [University of Oxford](https://ox.ac.uk/) focusing on <strong>Reinforcement Learning, World Models, Robotics and Reasoning & Exploring with LLMs</strong>. Working on meaningful AI that works by learning from experience and Bitter Lesson(s), I am supervised by [Prof. Jakob Foerster](https://www.jakobfoerster.com/) and [Prof. Perla Maiolino](https://ori.ox.ac.uk/people/perla-maiolino/) from the [Oxford Robotics Institute](https://ori.ox.ac.uk/). 
 
-My most recent papers include methods to make LLMs more [effective and diverse](https://ifg-llm.github.io/) through training or finetuning, [unification of Offline RL Algorithms](https://github.com/EmptyJackson/unifloral) to <strong>automatically discover</strong> new ones, and efficient [bioimpedance measurement](https://ieeexplore.ieee.org/document/11131214) solutions in Electronics. Currently exploring <strong>Bandits</strong>, <strong>Gradient-Free</strong> methods, <strong>stochastic processes</strong> and <strong> automating research with AI</strong>.
+My most recent papers include methods to make LLMs more [effective and diverse](https://ifg-llm.github.io/) through training or finetuning, [unification of Offline RL Algorithms](https://github.com/EmptyJackson/unifloral) to <strong>automatically discover</strong> new ones, and efficient [bioimpedance measurement](https://ieeexplore.ieee.org/document/11131214) solutions in Electronics. Currently exploring <strong>Bandits</strong>, <strong>Gradient-Free</strong> methods, <strong>stochastic processes</strong> and <strong> automating research with AI</strong>. Currently interning at [J.P. Morgan's AI Research](https://www.jpmorgan.com/technology/artificial-intelligence/about) group.
 
-I have served as a [reviewer]({{ '/cv/' | relative_url }}#academic_service) for journals like <strong>IEEE Robotics and Automation Letters</strong>, conferences like <strong>AAAI 2026, ICLR 2026, ICML 2025,  IEEE RoboSoft 2024</strong> and several recent <strong> ICML</strong>  and <strong> NeurIPS</strong>  workshops. I love good science, simple elegant work, clear papers and cool visualizations. I have casual opinions on art and comedy which could be silly interpolations of others'.
+I have served as a [reviewer]({{ '/cv/' | relative_url }}#academic_service) for journals like <strong>IEEE Robotics and Automation Letters</strong>, conferences like <strong>AAAI 2026, ICLR 2026, ICML 2025,  IEEE RoboSoft 2024</strong> and several workshops. I clearly written papers and cool visualizations. I have casual opinions on art and comedy which could be silly interpolations of others'.
 <!-- I am a PhD student at the University of Oxford and a 2022 Rhodes Scholar (the first Albanian national in history).  [subreddit](http://reddit.com) I am `reading` for my Engineering Science PhD with the Centre for Doctoral Training Program in Autonomous Intelligent Machines and Systems and plan to finish my thesis by Spring of 2026. My research interests include Robot Perception and Planning, Control Theory as well as Interpretable Machine Learning, Reinforcement Learning and mathematical approaches to AI Safety paradigms. In May 2022, I obtained an Electrical Engineering degree at NYU with University Honors and Great Distinction. My past endeavours include significant research work in Electronics, Robotics, Hardware Cybersecurity Attacks and Applied Mathematics. Through my diverse course load, I have always aimed to be as multifaceted and technically well-rounded as possible. I want to meaningfully apply my knowledge across domains and bravely, yet ethically, push to new challenging directions. The following is a compilation of some of my projects that I have found the most fun and interesting -->
 
 <!-- @inproceedings{cossovich2020robotario,
@@ -42,3 +42,5 @@ I have served as a [reviewer]({{ '/cv/' | relative_url }}#academic_service) for 
   year={2020},
   annotation={^ Acknowledgments mention, helped with soldering and robot assembly},
 } -->
+
+<!-- recent <strong> ICML</strong>  and <strong> NeurIPS</strong> -->
