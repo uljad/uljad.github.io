@@ -55,28 +55,6 @@ ninja.data = [{
             window.location.href = "/blog/2025/shkodra-elektronike/";
           
         },
-      },{id: "post-simaku-and-the-order-of-the-audience",
-        
-          title: "Simaku and the Order of the Audience",
-        
-        description: "Describing that time a famous popstar ended up unhoused",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/Simaku/";
-          
-        },
-      },{id: "post-the-myth-of-albanian-toughness-a-cultural-coping-mechanism",
-        
-          title: "The Myth of Albanian Toughness: A Cultural Coping Mechanism",
-        
-        description: "Describing why Albanians are not tough",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/Tough/";
-          
-        },
       },{id: "post-the-rise-of-the-performative-audience",
         
           title: "The Rise of the Performative Audience",
