@@ -67,7 +67,7 @@ ninja.data = [{
           
         },
       },{id: "news-llm-paper-accepted-at-icml-39-s-exait-workshop",
-          title: 'LLM Paper accepted at ICML&amp;#39;s EXAIT Workshop',
+          title: 'LLM paper accepted at ICML&amp;#39;s EXAIT Workshop',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/annoucement_exait/";
@@ -76,16 +76,21 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/annoucement_jpm/";
-            },},{id: "news-electronics-paper-accepted-at-ieee-journal",
-          title: 'Electronics paper accepted at IEEE Journal',
+            },},{id: "news-electronics-paper-accepted-at-ieee-journal-on-instrumentation",
+          title: 'Electronics paper accepted at IEEE Journal on Instrumentation',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/annoucement_tim/";
-            },},{id: "news-paper-accepted-at-neurips-as-an-oral",
-          title: 'Paper Accepted at NeurIPS as an Oral',
+            },},{id: "news-reinforcement-learning-paper-accepted-at-neurips-as-an-oral",
+          title: 'Reinforcement Learning paper accepted at NeurIPS as an Oral',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_1/";
+            },},{id: "news-review-paper-accepted-at-the-journal-of-clinical-medicine",
+          title: 'Review paper accepted at the Journal of Clinical Medicine',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/annoucement_jcm/";
             },},{id: "projects-hardware-design-and-power-analysis-attack-of-aes",
           title: 'Hardware Design and Power Analysis Attack of AES',
           description: "Breaking AES encryption through side-channel vulnerability analysis using Correlation Power Analysis (CPA) attacks",
