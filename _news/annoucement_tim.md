@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Electronics paper accepted at IEEE Journal
+title: Electronics paper accepted at IEEE Journal on Instrumentation
 date: 2025-08-07 15:48:00-0400
 inline: false
 related_posts: false
