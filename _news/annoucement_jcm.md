@@ -6,7 +6,7 @@ inline: false
 related_posts: false
 ---
 
-Our paper **"Toward Artificial Intelligence in oncology and cardiology: Systems, Challenges, and Opportunities"** was accepted at the [Journal of Clinical Medicine (JCM)](https://www.mdpi.com/journal/jcm), a Q1 journal according to JCR and CiteScore at the time of acceptance.
+Our paper **["Toward Artificial Intelligence in oncology and cardiology: Systems, Challenges, and Opportunities"](https://www.mdpi.com/2077-0383/14/21/7555)** was accepted at the [Journal of Clinical Medicine (JCM)](https://www.mdpi.com/journal/jcm), a Q1 journal according to JCR and CiteScore at the time of acceptance.
 
 ## Research Team
 
