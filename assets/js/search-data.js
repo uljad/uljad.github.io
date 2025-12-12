@@ -91,6 +91,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/annoucement_jcm/";
+            },},{id: "news-attended-neurips-2025-oral-amp-poster-live",
+          title: 'Attended NeurIPS 2025 — Oral &amp;amp; Poster live',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_neurips2025/";
             },},{id: "projects-hardware-design-and-power-analysis-attack-of-aes",
           title: 'Hardware Design and Power Analysis Attack of AES',
           description: "Breaking AES encryption through side-channel vulnerability analysis using Correlation Power Analysis (CPA) attacks",
