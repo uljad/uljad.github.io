@@ -44,7 +44,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-shkodra-elektronike-a-way-to-remember",
+        },{id: "post-intent-factored-generation-best-way-to-use-your-llm",
+        
+          title: 'Intent Factored Generation: Best way to use your LLM <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "A short overview of our Intent Factored Generation paper and why it helps produce diverse, coherent LLM outputs.",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://ifg-llm.github.io/", "_blank");
+          
+        },
+      },{id: "post-shkodra-elektronike-a-way-to-remember",
         
           title: "Shkodra Elektronike - A way to remember",
         
@@ -66,21 +77,21 @@ ninja.data = [{
             window.location.href = "/blog/2024/bad-comedy/";
           
         },
-      },{id: "news-llm-paper-accepted-at-icml-39-s-exait-workshop",
-          title: 'LLM paper accepted at ICML&amp;#39;s EXAIT Workshop',
+      },{id: "news-ifg-accepted-at-icml-39-s-exait-workshop",
+          title: 'IFG accepted at ICML&amp;#39;s EXAIT Workshop',
           description: "",
           section: "News",handler: () => {
-              window.location.href = "/news/annoucement_exait/";
+              window.location.href = "/news/announcement_exait/";
             },},{id: "news-started-internship-at-j-p-morgan-ai-research",
           title: 'Started Internship at J.P.Morgan AI Research',
           description: "",
           section: "News",handler: () => {
-              window.location.href = "/news/annoucement_jpm/";
+              window.location.href = "/news/announcement_jpm/";
             },},{id: "news-electronics-paper-accepted-at-ieee-journal-on-instrumentation",
           title: 'Electronics paper accepted at IEEE Journal on Instrumentation',
           description: "",
           section: "News",handler: () => {
-              window.location.href = "/news/annoucement_tim/";
+              window.location.href = "/news/announcement_tim/";
             },},{id: "news-reinforcement-learning-paper-accepted-at-neurips-as-an-oral",
           title: 'Reinforcement Learning paper accepted at NeurIPS as an Oral',
           description: "",
@@ -90,7 +101,7 @@ ninja.data = [{
           title: 'Review paper accepted at the Journal of Clinical Medicine',
           description: "",
           section: "News",handler: () => {
-              window.location.href = "/news/annoucement_jcm/";
+              window.location.href = "/news/announcement_jcm/";
             },},{id: "news-attended-neurips-2025-oral-amp-poster-live",
           title: 'Attended NeurIPS 2025 — Oral &amp;amp; Poster live',
           description: "",
