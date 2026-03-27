@@ -29,7 +29,7 @@ latest_posts:
 
 I am a 2022 <strong>Rhodes Scholar</strong> and <strong>PhD student</strong> in the [CDT-AIMS](https://aims.robots.ox.ac.uk/) program at the [University of Oxford](https://ox.ac.uk/) focusing on <strong>Reinforcement Learning, World Models, Exploration and Agentic LLMs</strong>. Working on meaningful AI that learns from experience, under the supervision of [Prof. Jakob Foerster](https://www.jakobfoerster.com/) and [Prof. Perla Maiolino](https://ori.ox.ac.uk/people/perla-maiolino/) from the [Oxford Robotics Institute](https://ori.ox.ac.uk/). 
 
-Incoming SR at <strong>Google DeepMind</strong> to work on Reinforcement Learning and LLMs.
+Incoming SR at <strong><a href="https://deepmind.google/" style="color: #1a73e8;">Google DeepMind</a></strong> to work on Reinforcement Learning and LLMs.
 <!-- Incoming RS Intern at Meta working on Agentic LLMs. -->
 
 My most recent papers include methods to make LLMs more [effective and diverse](https://ifg-llm.github.io/), [unification of Offline RL Algorithms](https://github.com/EmptyJackson/unifloral) to <strong>automatically discover</strong> new ones and [bioimpedance measurement](https://ieeexplore.ieee.org/document/11131214) in Electronics. Currently interested in <strong>Backprop-Free</strong> methods and <strong> automating research with AI</strong>. Previously interned at [J.P. Morgan's AI Research](https://www.jpmorgan.com/technology/artificial-intelligence/about) group.
