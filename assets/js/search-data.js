@@ -107,6 +107,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_neurips2025/";
+            },},{id: "news-released-the-pbt-nca-framework-for-evolving-many-worlds",
+          title: 'Released the PBT-NCA framework for Evolving Many Worlds',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_released_pbtnca/";
             },},{id: "projects-hardware-design-and-power-analysis-attack-of-aes",
           title: 'Hardware Design and Power Analysis Attack of AES',
           description: "Breaking AES encryption through side-channel vulnerability analysis using Correlation Power Analysis (CPA) attacks",
