@@ -44,7 +44,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-intent-factored-generation-best-way-to-use-your-llm",
+        },{id: "post-evolving-many-worlds-open-ended-discovery-with-cellular-automata",
+        
+          title: 'Evolving Many Worlds: Open-Ended Discovery with Cellular Automata <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "An overview of how our novelty-driven population-based training sustains emergent, lifelike dynamics in a differentiable substrate.",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://pbt-nca.github.io/", "_blank");
+          
+        },
+      },{id: "post-intent-factored-generation-best-way-to-use-your-llm",
         
           title: 'Intent Factored Generation: Best way to use your LLM <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
