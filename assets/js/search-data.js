@@ -123,6 +123,16 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_released_pbtnca/";
+            },},{id: "news-two-papers-accepted-to-icml-2026-in-korea",
+          title: 'Two papers accepted to ICML 2026 in Korea',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_icml2026/";
+            },},{id: "news-two-papers-accepted-to-rlc-2026-in-montreal",
+          title: 'Two papers accepted to RLC 2026 in Montreal',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_rlc2026/";
             },},{id: "projects-hardware-design-and-power-analysis-attack-of-aes",
           title: 'Hardware Design and Power Analysis Attack of AES',
           description: "Breaking AES encryption through side-channel vulnerability analysis using Correlation Power Analysis (CPA) attacks",
