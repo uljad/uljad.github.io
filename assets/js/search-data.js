@@ -133,6 +133,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_rlc2026/";
+            },},{id: "news-recognized-as-an-icml-2026-top-reviewer",
+          title: 'Recognized as an ICML 2026 Top Reviewer',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_icml2026_silver_reviewer/";
             },},{id: "projects-hardware-design-and-power-analysis-attack-of-aes",
           title: 'Hardware Design and Power Analysis Attack of AES',
           description: "Breaking AES encryption through side-channel vulnerability analysis using Correlation Power Analysis (CPA) attacks",
