@@ -138,6 +138,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_icml2026_silver_reviewer/";
+            },},{id: "news-evolving-many-worlds-accepted-to-alife-2026-as-oral",
+          title: 'Evolving Many Worlds accepted to ALife 2026 as Oral',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_alife2026/";
             },},{id: "projects-hardware-design-and-power-analysis-attack-of-aes",
           title: 'Hardware Design and Power Analysis Attack of AES',
           description: "Breaking AES encryption through side-channel vulnerability analysis using Correlation Power Analysis (CPA) attacks",
