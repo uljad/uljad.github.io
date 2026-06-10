@@ -50,6 +50,15 @@
   ],
   "work": [
     {
+      "name": "Google DeepMind",
+      "position": "Student Researcher",
+      "url": "https://deepmind.google/",
+      "startDate": "2026-06-01",
+      "endDate": "Present",
+      "summary": "Research internship on Game Theory, RL and LLMs.",
+      "highlights": ["Game Theory", "Reinforcement Learning", "Large Language Models", "Agents"]
+    },
+    {
       "name": "JPMorganChase",
       "position": "AI Research Associate",
       "url": "https://www.jpmorganchase.com/",
