@@ -217,6 +217,12 @@
   ],
   "awards": [
     {
+      "title": "Oral Spot at ALife Conference 2026",
+      "date": "2026-06-01",
+      "awarder": "International Society for Artificial Life",
+      "summary": "Accepted to the main track as an oral presentation at ALife 2026 in Waterloo, Canada. I was first author and co-lead on the 'Evolving Many Worlds' paper applying Population-Based Training to multi-agent Neural Cellular Automata environments."
+    },
+    {
       "title": "Oral Spot at NeurIPS 2025",
       "date": "2025-09-01",
       "awarder": "Neural Information Processing Systems Foundation",
