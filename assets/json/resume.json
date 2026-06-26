@@ -28,7 +28,8 @@
   "academic_service": [
     {
       "journals": [
-        "IEEE Robotics and Automation Letters"
+        "IEEE Robotics and Automation Letters",
+        "Transactions on Machine Learning Research"
       ],
       "conferences": [
         "NeurIPS 2026",
