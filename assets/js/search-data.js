@@ -143,6 +143,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_alife2026/";
+            },},{id: "news-one-paper-accepted-at-neurips-2026",
+          title: 'One paper accepted at NeurIPS 2026',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_neurips2026/";
             },},{id: "projects-hardware-design-and-power-analysis-attack-of-aes",
           title: 'Hardware Design and Power Analysis Attack of AES',
           description: "Breaking AES encryption through side-channel vulnerability analysis using Correlation Power Analysis (CPA) attacks",
